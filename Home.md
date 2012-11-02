@@ -6,6 +6,8 @@
 
 [[Rails Step by Step]]
 
+[[Deploying with WebLogic]]
+
 ### Understanding the Metal
 
 [JRuby Performance Tunning](https://github.com/jruby/jruby/wiki/PerformanceTuning)
