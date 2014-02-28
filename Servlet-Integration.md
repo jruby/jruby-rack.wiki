@@ -1,17 +1,19 @@
 ### Request
 
-* Servlet request attributes are passed through to the Rack environment.
-* Rack environment variables and headers can be overridden by Servlet request attributes.
+* request attributes set on the Servlet request are passed through to the Rack environment
+* setting request attributes is prior to setting the rack built-in environment variables
+  - thus setting `servlet_request['SCRIPT_NAME'] = '/home'` before the request is handled by JRuby-Rack changes `rack_request.env['SCRIPT_NAME']` (effectively avoiding `servlet_request.getScriptName`)
+* all servlet request header names are converted to the rack compatible *HTTP_Header_Name* format
 
-**TODO** more documentation needed
 
 ### Rack Environment
 
-* the context is accessible to any application both through the global variable `$servlet_context` and the Rack environment variable `env['java.servlet_context']`
-* the underlying Servlet request object is available in the Rack environment via the `java.servlet_request` key
-* similarly, the native response object is available via the `java.servlet_response` environment Hash key
+* the context is accessible to any application both through the global variable `$servlet_context` and the Rack environment variable **`env['java.servlet_context']`**
+* the underlying Servlet request object is available in the Rack environment via the **`java.servlet_request`** key
+* similarly, the native response object is available via the **`java.servlet_response`** environment Hash key
 
-**TODO** more documentation needed
+* `request.env['jruby.rack.version']` returns the JRuby-Rack version while `jruby.rack.rack.release` returns info about the currently used Rack version
+* JRuby-Rack's "internal" context (wrapper can be accessed using) `env['jruby.rack.context']`
 
 ### Servlet Sessions
 
