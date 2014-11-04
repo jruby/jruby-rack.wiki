@@ -4,7 +4,7 @@ JRuby-Rack gets also bundled when using [Warbler](http://github.com/jruby/warble
 
 ### Rack
 
-JRuby-Rack is compatible with multiple versions of [Rack](http://rack.rubyforge.org) (1.1 - 1.5). The rack gem is vendored and bundled with our artifacts, but it's rarely used these days. If you use **Bundler** and/or **Warbler** the bundled/packaged version will be used, it's only there as a last resort (for an out of the box **Rack** experience).
+JRuby-Rack is compatible with multiple versions of [Rack](http://rack.github.io/) (1.1 - 1.5). The rack gem is vendored and bundled with our artifacts, but it's rarely used these days. If you use **Bundler** and/or **Warbler** the bundled/packaged version will be used, it's only there as a last resort (for an out of the box **Rack** experience).
 
 ### JRuby on Rails
 
