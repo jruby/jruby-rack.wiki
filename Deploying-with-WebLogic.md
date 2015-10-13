@@ -1,6 +1,6 @@
 [Oracle WebLogic Server](http://www.oracle.com/technetwork/middleware/weblogic/overview/index.html) 11g (and possibly other older versions) require a bit of tuning to deploy JRuby-Rack applications.
 
-We'll set the required configuration in WebLogic's proprietary [deployment descriptor](http://docs.oracle.com/cd/E15051_01/wls/docs103/webapp/weblogic_xml.html) **weblogic.xml** :
+We'll set the required configuration in WebLogic's proprietary [deployment descriptor](http://docs.oracle.com/cd/E21764_01/web.1111/e13712/weblogic_xml.htm#WBAPP571) **weblogic.xml** :
 
 ```xml
 <!-- since WL 12 the XML name-space changed, make sure you use the correct one :
