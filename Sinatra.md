@@ -6,7 +6,7 @@
 
 `org.jruby.rack.RackInitializationException: no such file to load -- ...`
 
-Do not assume a **lib** (or any other folder) being on the `$LOAD_PATH` - make sure its properly added or use absolute requires.
+Do not assume a **lib** (or any other folder) being on the `$LOAD_PATH` - make sure its properly added or use `require_relative` or absolute `require File.expand_path ...`.
 
 ```ruby
 # config.ru
