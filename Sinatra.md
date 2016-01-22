@@ -16,7 +16,7 @@ There's no need to use handlers - JRuby-Rack does its own "rackup" boot process.
 
 ```ruby
 # config.ru
-require_relative 'sample/app.rb'
+require_relative 'sample/app'
 # Sample::App < Sinatra::Base
 
 # ** avoid Sample::App.run! instead: **
