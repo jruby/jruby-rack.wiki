@@ -12,7 +12,7 @@
 * the underlying Servlet request object is available in the Rack environment via the **`java.servlet_request`** key
 * similarly, the native response object is available via the **`java.servlet_response`** environment Hash key
 
-* `request.env['jruby.rack.version']` returns the JRuby-Rack version while `jruby.rack.rack.release` returns info about the currently used Rack version
+* `request.env['jruby.rack.version']` returns the JRuby-Rack version
 * JRuby-Rack's "internal" context (wrapper can be accessed using) `env['jruby.rack.context']`
 
 ### Servlet Sessions
